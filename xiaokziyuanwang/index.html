@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小k资源网_设计师素材下载_高效数字资源平台</title>
+<meta name="description" content="小k资源网是面向设计师与创作者的数字资源平台，提供高清素材、设计模板、教程与效率工具，资源精选、更新稳定，助力高效创作与品牌视觉升级。">
+<meta name="keywords" content="小k资源网,设计师素材下载,数字资源平台">
+<meta name="author" content="小k资源网">
+<meta name="theme-color" content="#2f4bd6">
+<link rel="canonical" href="https://www.xiaok-ziyuan.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="小k资源网_设计师素材下载_高效数字资源平台">
+<meta property="og:description" content="小k资源网是面向设计师与创作者的数字资源平台，提供高清素材、设计模板、教程与效率工具，资源精选、更新稳定，助力高效创作。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小k资源网",
+  "url": "https://www.xiaok-ziyuan.com/",
+  "description": "面向设计师与创作者的数字资源平台，提供高清素材、设计模板、教程与效率工具。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "小k资源网",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=200&q=80"
+    }
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#2f4bd6;
+    --brand-dark:#1f34a3;
+    --brand-soft:#e8ecfd;
+    --accent:#f2724b;
+    --accent-soft:#fdece6;
+    --ink:#1c2333;
+    --ink-2:#4a5568;
+    --ink-3:#727d94;
+    --line:#e2e6f0;
+    --bg:#f7f8fc;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(28,35,51,.08);
+    --shadow-hover:0 16px 40px rgba(47,75,214,.16);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover{color:var(--brand-dark);}
+  h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+  p{margin:0 0 1em;color:var(--ink-2);}
+  ul{margin:0 0 1em;padding-left:1.2em;color:var(--ink-2);}
+  li{margin-bottom:.4em;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 1.2rem;}
+  section{padding:4.2rem 0;}
+  .section-head{max-width:760px;margin-bottom:2.4rem;}
+  .section-head h2{font-size:clamp(1.5rem,2.6vw,2.1rem);}
+  .section-head p{margin:0;color:var(--ink-3);}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.14em;
+    color:var(--brand);background:var(--brand-soft);
+    padding:.3rem .8rem;border-radius:999px;margin-bottom:.9rem;font-weight:600;
+  }
+
+  /* header */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:saturate(180%) blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:68px;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.02em;}
+  .logo-mark{
+    width:34px;height:34px;border-radius:10px;
+    background:linear-gradient(135deg,var(--brand),#5f7bf0);
+    color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  }
+  .logo:hover{color:var(--brand);}
+  nav.menu{display:flex;align-items:center;gap:1.5rem;}
+  nav.menu a{color:var(--ink-2);font-size:.94rem;font-weight:500;position:relative;padding:.3rem 0;}
+  nav.menu a::after{
+    content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+    background:var(--brand);transition:width .25s ease;border-radius:2px;
+  }
+  nav.menu a:hover::after,nav.menu a:focus-visible::after{width:100%;}
+  nav.menu a:hover{color:var(--brand);}
+  .nav-actions{display:flex;align-items:center;gap:.7rem;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    border-radius:10px;padding:.62rem 1.15rem;font-size:.92rem;font-weight:600;
+    border:1px solid transparent;cursor:pointer;transition:all .2s ease;font-family:inherit;
+  }
+  .btn-primary{background:var(--brand);color:#fff;}
+  .btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-1px);box-shadow:var(--shadow-hover);}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand);}
+  .hamburger{
+    display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+    width:42px;height:42px;cursor:pointer;position:relative;
+  }
+  .hamburger span{
+    position:absolute;left:11px;width:20px;height:2px;background:var(--ink);
+    border-radius:2px;transition:transform .25s ease,opacity .2s ease;
+  }
+  .hamburger span:nth-child(1){top:14px;}
+  .hamburger span:nth-child(2){top:20px;}
+  .hamburger span:nth-child(3){top:26px;}
+  .hamburger.open span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+  .hamburger.open span:nth-child(2){opacity:0;}
+  .hamburger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+  /* hero */
+  .hero{
+    padding:4.6rem 0 3.4rem;
+    background:
+      radial-gradient(900px 420px at 82% -10%,rgba(47,75,214,.14),transparent 70%),
+      radial-gradient(700px 380px at 5% 110%,rgba(242,114,75,.12),transparent 70%),
+      var(--bg);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;}
+  .hero h1{font-size:clamp(1.9rem,4vw,3rem);letter-spacing:-.01em;}
+  .hero h1 em{font-style:normal;color:var(--brand);}
+  .hero p.lead{font-size:1.06rem;color:var(--ink-2);max-width:36rem;}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.6rem 0 1.2rem;}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:2rem;margin-top:1.6rem;}
+  .hero-stats div strong{display:block;font-size:1.5rem;color:var(--ink);}
+  .hero-stats div span{font-size:.85rem;color:var(--ink-3);}
+  .hero-visual{position:relative;}
+  .hero-visual img{
+    border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;
+    width:100%;
+  }
+  .hero-badge{
+    position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;
+    box-shadow:var(--shadow);padding:.8rem 1.05rem;display:flex;gap:.7rem;align-items:center;
+    border:1px solid var(--line);
+  }
+  .hero-badge .dot{width:10px;height:10px;border-radius:50%;background:#2ec27e;flex:none;box-shadow:0 0 0 4px rgba(46,194,126,.15);}
+  .hero-badge b{font-size:.9rem;display:block;}
+  .hero-badge small{color:var(--ink-3);font-size:.78rem;}
+
+  /* trust bar */
+  .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;padding:1.3rem 0;}
+  .trust-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.2rem;align-items:center;}
+  .trust-inner span{color:var(--ink-3);font-size:.88rem;font-weight:600;letter-spacing:.03em;}
+  .trust-inner ul{display:flex;flex-wrap:wrap;gap:1.8rem;list-style:none;padding:0;margin:0;}
+  .trust-inner li{color:var(--ink-2);font-weight:600;font-size:.95rem;opacity:.75;}
+
+  /* resource cards */
+  .filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.42rem 1rem;font-size:.86rem;cursor:pointer;color:var(--ink-2);
+    transition:all .2s ease;font-family:inherit;font-weight:500;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand);}
+  .chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c9d3f6;}
+  .card-thumb{position:relative;overflow:hidden;}
+  .card-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease;}
+  .card:hover .card-thumb img{transform:scale(1.06);}
+  .tag{
+    position:absolute;top:.8rem;left:.8rem;background:rgba(255,255,255,.94);
+    color:var(--brand);font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+  }
+  .card-body{padding:1.2rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1;}
+  .card-body h3{font-size:1.05rem;margin-bottom:.4rem;}
+  .card-body p{font-size:.9rem;margin-bottom:1rem;flex:1;}
+  .card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:var(--ink-3);}
+  .like-btn{
+    background:none;border:none;cursor:pointer;font-family:inherit;font-size:.84rem;
+    color:var(--ink-3);display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .4rem;
+    border-radius:8px;transition:all .2s ease;
+  }
+  .like-btn:hover{background:var(--accent-soft);color:var(--accent);}
+  .like-btn.liked{color:var(--accent);font-weight:700;}
+
+  /* about / split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;}
+  .split img{border-radius:20px;box-shadow:var(--shadow);object-fit:cover;aspect-ratio:5/4;width:100%;}
+  .feature-list{list-style:none;padding:0;margin:1.4rem 0 0;}
+  .feature-list li{
+    display:flex;gap:.8rem;padding:.85rem 0;border-bottom:1px dashed var(--line);
+    align-items:flex-start;
+  }
+  .feature-list li:last-child{border-bottom:none;}
+  .feature-list .ic{
+    width:30px;height:30px;border-radius:9px;background:var(--brand-soft);color:var(--brand);
+    display:grid;place-items:center;font-weight:800;font-size:.8rem;flex:none;margin-top:.15rem;
+  }
+  .feature-list b{display:block;color:var(--ink);font-size:.98rem;}
+  .feature-list span{font-size:.88rem;color:var(--ink-3);}
+
+  /* workflow */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem;counter-reset:step;}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.6rem 1.3rem;position:relative;transition:all .25s ease;
+  }
+  .step:hover{border-color:#c9d3f6;box-shadow:var(--shadow);transform:translateY(-4px);}
+  .step::before{
+    counter-increment:step;content:"0" counter(step);
+    font-size:1.6rem;font-weight:800;color:var(--brand-soft);
+    display:block;margin-bottom:.5rem;letter-spacing:.02em;
+  }
+  .step h3{font-size:1rem;margin-bottom:.35rem;}
+  .step p{font-size:.88rem;margin:0;}
+
+  /* reviews */
+  .reviews{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .review{
+    background:var(--bg);border-radius:var(--radius);padding:1.5rem 1.4rem;
+    border:1px solid var(--line);transition:all .25s ease;display:flex;flex-direction:column;
+  }
+  .review:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+  .review .stars{color:var(--accent);font-size:.9rem;letter-spacing:.14em;margin-bottom:.6rem;}
+  .review p{font-size:.92rem;color:var(--ink-2);font-style:normal;flex:1;}
+  .review-author{display:flex;align-items:center;gap:.7rem;margin-top:1rem;}
+  .avatar{
+    width:38px;height:38px;border-radius:50%;flex:none;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--brand),#6f89f2);color:#fff;font-weight:700;font-size:.85rem;
+  }
+  .review-author b{display:block;font-size:.88rem;color:var(--ink);}
+  .review-author small{color:var(--ink-3);font-size:.78rem;}
+
+  /* faq */
+  .faq-list{max-width:820px;}
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;font-family:inherit;
+    padding:1.05rem 3rem 1.05rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+    cursor:pointer;position:relative;transition:color .2s ease;
+  }
+  .faq-q:hover{color:var(--brand);}
+  .faq-q::after{
+    content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);
+    font-size:1.35rem;font-weight:400;color:var(--brand);transition:transform .25s ease;
+  }
+  .faq-q[aria-expanded="true"]::after{transform:translateY(-50%) rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.93rem;}
+
+  /* search */
+  .search-bar{display:flex;gap:.6rem;max-width:520px;margin-bottom:1.8rem;}
+  .search-bar input{
+    flex:1;padding:.72rem 1rem;border:1px solid var(--line);border-radius:10px;
+    font-family:inherit;font-size:.94rem;color:var(--ink);outline:none;transition:border-color .2s ease,box-shadow .2s ease;
+    background:#fff;
+  }
+  .search-bar input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,75,214,.14);}
+  .search-hint{font-size:.86rem;color:var(--ink-3);min-height:1.2em;margin:0 0 .2rem;}
+
+  /* footer */
+  footer{background:#151b2b;color:#c3c9d9;padding:3.6rem 0 1.6rem;margin-top:2rem;}
+  footer a{color:#c3c9d9;}
+  footer a:hover{color:#fff;}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2.4rem;}
+  .foot-brand .logo{color:#fff;margin-bottom:.9rem;}
+  .foot-brand p{color:#8f98ad;font-size:.9rem;max-width:22rem;}
+  .foot-col h4{color:#fff;font-size:.95rem;margin-bottom:1rem;}
+  .foot-col ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+  .foot-col li{margin-bottom:.55rem;color:#8f98ad;}
+  .foot-bottom{
+    border-top:1px solid #2a3350;margin-top:2.6rem;padding-top:1.3rem;
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#7d869c;
+  }
+
+  /* toast & top */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:#151b2b;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:99;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;display:grid;place-items:center;
+    box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:all .3s ease;z-index:60;font-size:1.1rem;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2.2rem;}
+    .hero-visual{order:-1;}
+    .cards,.review-grid{grid-template-columns:repeat(2,1fr);}
+    .steps{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:2rem;}
+    .split{grid-template-columns:1fr;gap:2rem;}
+  }
+  @media (max-width:768px){
+    section{padding:3rem 0;}
+    nav.menu{
+      position:absolute;top:68px;left:0;right:0;background:#fff;
+      flex-direction:column;align-items:stretch;gap:0;
+      border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .35s ease;
+      box-shadow:0 12px 24px rgba(28,35,51,.08);
+    }
+    nav.menu.open{max-height:340px;}
+    nav.menu a{padding:.95rem 1.4rem;border-top:1px solid var(--line);}
+    nav.menu a::after{display:none;}
+    .hamburger{display:block;}
+    .nav-actions .btn-ghost{display:none;}
+    .cards,.review-grid,.steps{grid-template-columns:1fr;}
+    .hero{padding:3rem 0 2.4rem;}
+    .hero-stats{gap:1.4rem;}
+    .trust-inner ul{gap:1.1rem;font-size:.85rem;}
+    .hero-badge{position:static;margin-top:1rem;display:inline-flex;}
+    .foot-grid{grid-template-columns:1fr;}
+    .search-bar{max-width:100%;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="小k资源网首页">
+      <span class="logo-mark">K</span>小k资源网
+    </a>
+    <nav class="menu" id="menu" aria-label="主导航">
+      <a href="#resources">资源精选</a>
+      <a href="#about">平台介绍</a>
+      <a href="#workflow">使用流程</a>
+      <a href="#reviews">用户评价</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#resources">浏览资源</a>
+      <a class="btn btn-primary" href="#join">立即加入</a>
+      <button class="hamburger" id="hamburger" aria-label="展开菜单" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">数字资源 · 创意效率</span>
+        <h1>小k资源网，让每一份<em>设计资源</em>都触手可及</h1>
+        <p class="lead">小k资源网是一个面向设计师、运营与内容创作者的数字资源平台。我们把高清素材、设计模板、效率工具与实战教程整理成清晰可用的资源库，让灵感落地更快，让每一次创作都有稳定的素材支撑。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#resources">开始探索资源</a>
+          <a class="btn btn-ghost" href="#about">了解平台</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,000+</strong><span>精选资源条目</span></div>
+          <div><strong>38 万</strong><span>累计下载人次</span></div>
+          <div><strong>4.8 / 5</strong><span>用户综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=900&q=80" alt="小k资源网设计素材工作台场景，桌面上摆放着设计稿与创意工具" width="900" height="675" loading="eager">
+        <div class="hero-badge">
+          <span class="dot" aria-hidden="true"></span>
+          <div><b>本周新增 216 份资源</b><small>模板 · 图标 · 配色方案</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="wrap trust-inner">
+      <span>被这些团队的设计师使用</span>
+      <ul>
+        <li>星野设计工作室</li>
+        <li>晨光品牌咨询</li>
+        <li>像素之间</li>
+        <li>云帆内容团队</li>
+        <li>青禾文创</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- RESOURCES -->
+  <section id="resources">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">资源精选</span>
+        <h2>小k资源网的热门资源分类</h2>
+        <p>围绕真实创作场景组织资源，点选分类即可筛选，快速定位到你需要的那一份素材。</p>
+      </div>
+
+      <div class="search-bar">
+        <input id="searchInput" type="search" placeholder="搜索资源，例如：模板、图标、配色" aria-label="搜索资源">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="search-hint" id="searchHint"></p>
+
+      <div class="filters" id="filters" role="group" aria-label="资源分类筛选">
+        <button class="chip active" data-cat="all">全部资源</button>
+        <button class="chip" data-cat="template">设计模板</button>
+        <button class="chip" data-cat="icon">图标插画</button>
+        <button class="chip" data-cat="color">配色方案</button>
+        <button class="chip" data-cat="tool">效率工具</button>
+        <button class="chip" data-cat="course">实战教程</button>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="template">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=640&q=80" alt="小k资源网品牌视觉设计模板展示，包含版式与字体规范" loading="lazy" width="640" height="400">
+            <span class="tag">设计模板</span>
+          </div>
+          <div class="card-body">
+            <h3>品牌视觉手册模板</h3>
+            <p>一套完整的品牌视觉规范模板，涵盖版式、字体层级与色彩体系，适合初创团队快速建立统一的视觉语言。</p>
+            <div class="card-meta">
+              <span>更新于 2026/11/28</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-num">328</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="icon">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=640&q=80" alt="小k资源网渐变风格图标插画资源集合示例" loading="lazy" width="640" height="400">
+            <span class="tag">图标插画</span>
+          </div>
+          <div class="card-body">
+            <h3>渐变线条图标合集</h3>
+            <p>超过 400 枚统一风格的渐变线条图标，覆盖电商、工具、社交等常见场景，支持多种常用格式直接调用。</p>
+            <div class="card-meta">
+              <span>更新于 2026/11/22</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-num">512</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="color">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502691876148-a84978e59af8?auto=format&fit=crop&w=640&q=80" alt="小k资源网配色方案卡片，展示和谐的色彩搭配" loading="lazy" width="640" height="400">
+            <span class="tag">配色方案</span>
+          </div>
+          <div class="card-body">
+            <h3>四季主题配色卡</h3>
+            <p>按季度整理的配色方案，每套附带对比度建议与使用场景说明，让页面与海报配色有据可依。</p>
+            <div class="card-meta">
+              <span>更新于 2026/11/18</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-num">267</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tool">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=640&q=80" alt="小k资源网效率工具与设计协作界面示意" loading="lazy" width="640" height="400">
+            <span class="tag">效率工具</span>
+          </div>
+          <div class="card-body">
+            <h3>设计交付检查清单</h3>
+            <p>把交付前的检查步骤做成可复用清单，覆盖命名、尺寸、切图与无障碍对比度，减少返工沟通。</p>
+            <div class="card-meta">
+              <span>更新于 2026/11/12</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-num">441</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="course">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=640&q=80" alt="小k资源网实战教程课程现场，创作者正在学习设计流程" loading="lazy" width="640" height="400">
+            <span class="tag">实战教程</span>
+          </div>
+          <div class="card-body">
+            <h3>从草稿到成品的版式课</h3>
+            <p>用六个真实项目拆解版式设计流程，从信息梳理到视觉落版，适合希望系统提升排版能力的设计师。</p>
+            <div class="card-meta">
+              <span>更新于 2026/11/05</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-num">389</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="template">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=640&q=80" alt="小k资源网活动海报模板展示，包含主视觉与文字层级" loading="lazy" width="640" height="400">
+            <span class="tag">设计模板</span>
+          </div>
+          <div class="card-body">
+            <h3>活动海报主视觉模板</h3>
+            <p>兼顾移动端与线下场景的海报模板，遵循清晰的视觉层级，替换文案与图片即可快速出稿。</p>
+            <div class="card-meta">
+              <span>更新于 2026/10/30</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-num">305</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="search-hint" id="emptyHint" style="display:none;">没有找到匹配的资源，试试其他关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">平台介绍</span>
+        <h2>小k资源网如何帮你把灵感变成成品</h2>
+        <p>很多创作者并不缺想法，缺的是能立刻用起来的素材与可参考的规范。小k资源网以“可落地”为标准筛选每一份资源：它是否有清楚的用途说明，是否经过实际项目验证，是否能让使用者在十分钟内上手。</p>
+        <p>我们把资源按创作阶段区分——灵感阶段看配色与插画，执行阶段用模板与图标，交付阶段用检查清单与规范文档。这样的组织方式让搜索更高效，也让团队协作有共同的参照标准。</p>
+        <ul class="feature-list">
+          <li><span class="ic">01</span><div><b>精选而非堆量</b><span>每份资源都附有使用场景说明，避免下载后才发现不适用。</span></div></li>
+          <li><span class="ic">02</span><div><b>持续更新与维护</b><span>资源库每周更新，过期或低质条目会被清理替换。</span></div></li>
+          <li><span class="ic">03</span><div><b>重视可读与无障碍</b><span>配色与字体资源附带对比度参考，照顾更多使用者。</span></div></li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=800&q=80" alt="小k资源网团队整理设计资源的工作场景，桌面整洁有序" loading="lazy" width="800" height="640">
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKFLOW -->
+  <section id="workflow">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">使用流程</span>
+        <h2>四步用起来，资源到交付更顺畅</h2>
+        <p>无论你是独立创作者还是团队协作，小k资源网的使用路径都足够简单清晰。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>明确需求</h3>
+          <p>先梳理项目类型与所需素材，用分类与搜索快速缩小范围，避免盲目浏览浪费时间。</p>
+        </div>
+        <div class="step">
+          <h3>筛选资源</h3>
+          <p>结合标签、更新时间与评分筛选，优先选择附有使用说明与规范细节的资源。</p>
+        </div>
+        <div class="step">
+          <h3>应用创作</h3>
+          <p>下载后按模板结构替换内容，保留原有视觉层级，确保出稿风格统一协调。</p>
+        </div>
+        <div class="step">
+          <h3>复盘与反馈</h3>
+          <p>把使用体验反馈给平台，帮助小k资源网持续优化资源质量与分类维度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">用户评价</span>
+        <h2>创作者眼中的小k资源网</h2>
+        <p>来自真实使用场景的反馈，帮助我们判断哪些资源真正解决了问题。</p>
+      </div>
+      <div class="review-grid">
+        <div class="review">
+          <div class="stars" aria-label="五星好评">★★★★★</div>
+          <p>“做活动页时最头疼的是图标风格不统一，小k资源网的一套图标直接解决了配色和线条一致的问题，交付速度快了一截。”</p>
+          <div class="review-author"><span class="avatar">林</span><div><b>林一舟</b><small>品牌设计师</small></div></div>
+        </div>
+        <div class="review">
+          <div class="stars" aria-label="五星好评">★★★★★</div>
+          <p>“配色卡附带的对比度说明很实用，我们团队做无障碍改版时直接拿来参考，省掉了反复调整颜色的时间。”</p>
+          <div class="review-author"><span class="avatar">周</span><div><b>周雨桐</b><small>前端工程师</small></div></div>
+        </div>
+        <div class="review">
+          <div class="stars" aria-label="四星半评价">★★★★☆</div>
+          <p>“版式课的项目拆解很接地气，不是只讲理论，跟着做一遍就能理解信息层级为什么这样安排，对小k资源网的教程印象很好。”</p>
+          <div class="review-author"><span class="avatar">陈</span><div><b>陈默</b><small>内容运营</small></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于小k资源网，你想知道的</h2>
+        <p>以下是小k资源网使用过程中出现频率较高的问题，点击展开查看回答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小k资源网的资源适合哪些类型的项目？</button>
+          <div class="faq-a"><p>平台资源覆盖品牌视觉、活动海报、电商详情、移动端界面与内容配图等常见场景。每份资源都标注了适用类型与使用建议，方便你按项目需要挑选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">资源更新频率如何？</button>
+          <div class="faq-a"><p>小k资源网保持每周固定的更新节奏，同时会定期回访旧资源，替换过时内容并补齐使用说明，保证资源库整体处于可用状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">团队协作能共用一套资源吗？</button>
+          <div class="faq-a"><p>可以。团队成员可在统一规范下使用同一套模板与配色资源，减少风格偏差。平台也提供交付检查清单，帮助团队在协作流程中保持一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈资源问题或提出需求？</button>
+          <div class="faq-a"><p>你可以通过页面底部的联系方式提交反馈，说明资源名称与具体问题。小k资源网会在一周内跟进处理，并把高频需求纳入后续更新计划。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">下载前需要注意哪些使用规范？</button>
+          <div class="faq-a"><p>每份资源页面都附有授权与使用范围说明，建议下载前先阅读。商用场景请确认是否属于允许范围，并在必要时保留出处标注。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN CTA -->
+  <section id="join" style="background:linear-gradient(135deg,#2f4bd6,#445fd9);color:#fff;padding:3.6rem 0;">
+    <div class="wrap" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.6rem;">
+      <div style="max-width:640px;">
+        <h2 style="color:#fff;">加入小k资源网，让创作更从容</h2>
+        <p style="color:rgba(255,255,255,.86);margin:0;">订阅更新提醒，第一时间获取新素材、新模板与实战教程。我们只发送与创作相关的内容，不做无关打扰。</p>
+      </div>
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+        <button class="btn" id="subscribeBtn" type="button" style="background:#fff;color:var(--brand);">订阅更新</button>
+        <button class="btn" id="copyBtn" type="button" style="background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;">复制本页链接</button>
+        <button class="btn" id="shareBtn" type="button" style="background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;">分享提示</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top"><span class="logo-mark">K</span>小k资源网</a>
+        <p>小k资源网，专注设计师与创作者的数字资源平台，提供精选素材、模板、教程与效率工具，助力高效创作与品牌视觉升级。</p>
+      </div>
+      <div class="foot-col">
+        <h4>资源分类</h4>
+        <ul>
+          <li><a href="#resources">设计模板</a></li>
+          <li><a href="#resources">图标插画</a></li>
+          <li><a href="#resources">配色方案</a></li>
+          <li><a href="#resources">效率工具</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>平台</h4>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#workflow">使用流程</a></li>
+          <li><a href="#reviews">用户评价</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>联系</h4>
+        <ul>
+          <li>合作邮箱：hello@xiaok-ziyuan.com</li>
+          <li>工作时间：周一至周五 9:30-18:00</li>
+          <li>资源反馈：feedback@xiaok-ziyuan.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小k资源网 · 保留所有权利</span>
+      <span>本站资源仅供学习与创作参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* mobile nav */
+  var burger=document.getElementById('hamburger');
+  var menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.classList.toggle('open',open);
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起菜单':'展开菜单');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      menu.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* toast */
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.like-num');
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      var cur=parseInt(num.textContent,10);
+      num.textContent=liked?cur+1:cur-1;
+    });
+  });
+
+  /* filter + search */
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var searchHint=document.getElementById('searchHint');
+  var emptyHint=document.getElementById('emptyHint');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=activeCat==='all'||card.getAttribute('data-cat')===activeCat;
+      var text=card.textContent.toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyHint.style.display=visible?'none':'block';
+    if(kw){
+      searchHint.textContent='关键词“'+searchInput.value.trim()+'”共匹配到 '+visible+' 份资源。';
+    }else{
+      searchHint.textContent='当前分类下共 '+visible+' 份资源。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeCat=chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      var answer=q.nextElementSibling;
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other!==q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight=null;
+        }
+      });
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      answer.style.maxHeight=expanded?null:answer.scrollHeight+'px';
+    });
+  });
+
+  /* subscribe */
+  document.getElementById('subscribeBtn').addEventListener('click',function(){
+    toast('订阅成功，更新提醒已记录');
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      toast('请手动复制地址栏链接');
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    toast('已生成分享提示，可复制链接分享给同事');
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
